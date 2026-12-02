@@ -49,6 +49,12 @@ flux_oiii5007 = cat["Flux_OIII5007_fitl"] * 1e-17
 
 For each fitting scheme, NLS1 selection requires `FWHM - FWHM_Err < 2000 km/s` and `FWHM < 2200 km/s`. Flags are `1` for selected objects, `0` for unselected objects, and `-1` for unavailable classification inputs.
 
+## Classification models
+
+Inference code and pretrained weights are available in the [Type 1 AGN spectral classifier](https://github.com/Lyc-yeye/agn-type1-probability-pipeline). The first-stage broad-Hβ score corresponds to `P_broadHbeta` in the `v0.0.2` full catalog. The additional NLS1/BLS1 model scores are separate from this catalog's flags based on fitted line widths.
+
+The model code and weights are for non-commercial scientific research, with **Li et al. (2026), Paper II, submitted** as the methods citation. See the model repository's [license](https://github.com/Lyc-yeye/agn-type1-probability-pipeline/blob/main/LICENSE) and [citation information](https://github.com/Lyc-yeye/agn-type1-probability-pipeline/blob/main/CITATION.cff). For this catalog, cite **Yao et al. (2026), Paper I**, as below.
+
 ## Citation
 
 If you use this catalog, please cite the paper (arXiv: [2610.13218](https://arxiv.org/abs/2610.13218)).
